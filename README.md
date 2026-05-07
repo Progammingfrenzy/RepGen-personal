@@ -1,3 +1,19 @@
+## Portfolio Note
+# RepGen Reliability Improvements
+
+This repository is a personal portfolio copy of a completed course project. It is shared to demonstrate my software development experience for interviews.
+
+Some starter/team project code may be included for context. My main contributions are described below. Sensitive environment variables and API keys are intentionally not included.
+
+## My Contributions
+
+- Worked inside an existing research codebase
+- Improved backend/pipeline failure reporting
+- Added clearer status handling for refinement, planning, and generation stages
+- Helped distinguish partial success, full failure, and backend/API-key-related issues
+- Practiced debugging pipeline behavior and tracing errors across files
+
+
 # Imitation Game: Reproducing Deep Learning Bugs Leveraging an Intelligent Agent
 
 **Authors**: Mehil B. Shah, Mohammad Masudur Rahman, Foutse Khomh
