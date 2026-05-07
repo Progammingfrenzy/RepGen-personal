@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.local
+*.key
+*.pem
+serviceAccountKey.json
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# outputs/cache
+*.log
+.DS_Store
+.vscode/
